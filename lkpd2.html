@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // let nama = prompt("masukan nama") //input//
+        // let gajipokok = Number (prompt) ("masukan gaji pokok") //inpput//
+        // let tunjangan =gajipokok*0.2 //proses//
+        // let pajak =gajipokok*0.15 //proses//
+        // let gajibersih = (gajipokok - pajak) + tunjangan //proses//
+
+        // alert ("============gaji karyawan==========" + "\n"+
+        //     "nama karyawan : " + nama + "\n" +
+        //     "gaji pokok karyawan karyawan : " + gajipokok +  "\n" +
+        //     "tunjangan karyawan : " + tunjangan + "\n" +
+        //     "pajak karyawan : " + pajak + "\n" +
+        //     "gaji karyawan : " + gajibersih + "\n" +
+        // )
+
+        //no 2//
+        // let jam = Number (prompt("masukan jam") )
+        // let menit = Number (prompt("masukan menit") )
+        // let detik = Number (prompt("masukan detik") )
+        // let total = ("total") + (jam * 3600)+(menit * 60)+("detik")
+        // alert ("==================================================konversi jam=================================================="+
+        //     "jam" + jam + "\n" +
+        // "menit "+ menit + "\n" +
+        // "detik" + detik + "\n" 
+        // )
+
+        //no 3//
+        let jumlahdetik = Number(prompt ("masukan total detik"))
+        let jam = Math.floor (jumlahdetik / 3600) //1,...//
+        let sisadetikjam = jumlahdetik % 3600 //1800//
+        let menit = Math.floor(sisadetikjam / 60)//30//
+        let sisadetikmenit = sisadetikjam % 60//40//
+        alert ("=====hitung konversi waktu=====" + "\n" +
+            "jam : " + jam + "\n" +
+            "menit : " + menit + "\n" +
+            "detik : " + sisadetikmenit + "\n"
+        )
+    </script>
+</body>
+</html>

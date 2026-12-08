@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //nomer 1//
+
+        // let mtk = Number(prompt("masukan nilai mtk"))
+        // let indo = Number(prompt("masukan nilai b.indo"))
+        // let inggris = Number(prompt("masukan nilai b.inggris"))
+        // let dpk = Number(prompt("masukan nilai dpk"))
+        // let agama = Number(prompt("masukan nilai agama"))
+        // let kehadiran = Number(prompt("masukan presentase kehadiran"))
+
+        // let total = mtk + indo + inggris + dpk + agama
+        // let ratarata = total / 5
+
+        // if (total >=475 && kehadiran == 100){
+        //     alert ('total nilai : ${total} \n rata-rata : ${ratarata} \n keterangan : LULUS') 
+        // }else{
+        //     alert ('total nilai : ${total} \n rata-rata : ${ratarata} \n keterangan : TIDAK LULUSS')
+        // }
+
+
+        
+        //nomer 2//
+        
+        function bioskop() {
+
+    let vip = Number(prompt("Jumlah tiket VIP terjual:"));
+    let eksekutif = Number(prompt("Jumlah tiket Eksekutif terjual:"));
+    let ekonomi = Number(prompt("Jumlah tiket Ekonomi terjual:"));
+
+    try {
+
+        if (isNaN(vip) || isNaN(eksekutif) || isNaN(ekonomi)) {
+            throw new Error("Input jumlah tiket harus berupa angka!");
+        }
+
+        if (vip < 0 || vip > 50 || eksekutif < 0 || eksekutif > 50 || ekonomi < 0 || ekonomi > 50) {
+            throw new Error("Jumlah tiket harus antara 0 sampai 50!");
+        }
+
+        let hargaVIP = 100000;
+        let hargaEksekutif = 75000;
+        let hargaEkonomi = 50000;
+
+        let penjualanVIP = vip * hargaVIP;
+        let penjualanEksekutif = eksekutif * hargaEksekutif;
+        let penjualanEkonomi = ekonomi * hargaEkonomi;
+
+        let persenVIP;
+
+        if (vip >= 35) {
+            persenVIP = 0.25;
+        } else if (vip >= 20) {
+            persenVIP = 0.15;
+        } else {
+            persenVIP = 0.05;
+        }
+
+        let persenEksekutif;
+
+        if (eksekutif >= 40) {
+            persenEksekutif = 0.20;
+        } else if (eksekutif >= 20) {
+            persenEksekutif = 0.10;
+        } else {
+            persenEksekutif = 0.02;
+        }
+
+        let persenEkonomi = 0.07;
+
+        let untungVIP = penjualanVIP * persenVIP;
+        let untungEksekutif = penjualanEksekutif * persenEksekutif;
+        let untungEkonomi = penjualanEkonomi * persenEkonomi;
+
+        let totalTiket = vip + eksekutif + ekonomi;
+        let totalKeuntungan = untungVIP + untungEksekutif + untungEkonomi;
+
+        alert(
+            "HASIL PENJUALAN BIOSKOP\n\n" +
+            "Tiket VIP: " + vip + " tiket\n" +
+            "Keuntungan VIP: Rp" + untungVIP + "\n\n" +
+
+            "Tiket Eksekutif: " + eksekutif + " tiket\n" +
+            "Keuntungan Eksekutif: Rp" + untungEksekutif + "\n\n" +
+
+            "Tiket Ekonomi: " + ekonomi + " tiket\n" +
+            "Keuntungan Ekonomi: Rp" + untungEkonomi + "\n\n" +
+
+            "Total Tiket: " + totalTiket + "\n" +
+            "Total Keuntungan: Rp" + totalKeuntungan
+        );
+
+    } catch(err) {
+        alert("Ada yang salah!\n" + err.name + " " + err.message);
+    } finally {
+        alert("Terimakasih telah menggunakan program bioskop!");
+    }
+}
+
+bioskop();
+    </script>
+</body>
+</html>

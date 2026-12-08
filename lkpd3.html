@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //nomer 1//
+        // function hargabuah(){
+        // let berat = Number(prompt("masukan jumlah gramasi jeruk"))
+        //     let hargapg = 500;
+        //     let total = berat * hargapg * 10
+        //     let diskon = total * 0.05
+        //     let setelahdiskon = total - diskon
+
+        //      alert ("berat buah : " + total + "\n" +
+        //     "diskon Rp" + diskon + "\n" )
+    
+        // }
+        // hargabuah()
+
+
+//nomer 2//        
+// let bilbul = Number (prompt("masukan bilangan bulat : "))
+// function hitungAngka(angka) {
+//     let satuan = angka % 10;
+//     let puluhan = Math.floor(angka % 10) / 10;
+//     let ratusan = Math.floor(angka % 100) / 10;
+
+//     alert(`
+//         satuan: ${satuan}
+//         puluhan: ${puluhan}
+//         ratusan: ${ratusan}
+//     `)
+// }
+// hitungAngka(bilbul)
+
+
+//nomer 3//
+
+
+function fahrenheit(){
+        let fahrenheit =parseFloat(prompt("Masukan suhu dalam Fahrenheit:"));
+        let celsius = (fahrenheit - 32) * 5 / 9;
+        let suhu 
+        if (fahrenheit >300){
+            suhu = "panas"
+        } if (fahrenheit < 250){
+            suhu = "dingin"
+        } else {
+            suhu = "normal"
+        }
+        alert(`Suhu dalam Fahrenheit: ${fahrenheit}°F\nSuhu dalam Celsius: ${celsius.toFixed(2)}°C\nKondisi suhu: ${suhu}`);
+    }
+    fahrenheit();
+
+
+        </script>
+</body>
+</html>

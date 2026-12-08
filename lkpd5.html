@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>latihan 5</title>
+</head>
+<body>
+    <script>
+        let hari = Number (prompt("masukan hari"))
+        let rolelogin = (prompt("siapakah anda disekolah"))
+        let jurusan = Number (prompt("masukan kode jurusan anda"))
+        let parkir = (prompt("masukan kendaraan anda"))
+        switch (hari){
+            case 1 :
+                hari = " senin"
+            break;
+            case 2 :
+                hari = " selasa"
+            break;
+            case 3 :
+                hari = " rabu"
+            break;
+            case 4 :
+                hari = " kamis"
+            break;
+            case 5 :
+                hari = " jumat"
+            break;
+            case 6 :
+                hari = " sabtu"
+            break;
+            case 7 :
+                hari = " minggu"
+        }
+        switch (rolelogin){
+            case " admin" :
+                login = " admin"
+            break;
+            case " guru" :
+                login = " guru"
+            break;
+            case " siswa" :
+                login = " siswa"
+        }
+        switch (jurusan){
+            case 1 :
+                jurusan = " PPLG"
+            break;
+            case 2 :
+                jurusan = " TJKT"
+            break;
+            case 3 :
+                jurusan = " DKV"
+        }
+        switch (parkir){
+            case "sepeda" :
+                parkir = 1000
+            break;
+            case "motor" :
+                parkir = 2000
+            break;
+            case "mobil" :
+                parkir = 5000
+        }
+        let bulan = Number (prompt("masukan bulan"))
+        switch (bulan){
+            case 1 :
+            case 3 :
+            case 5 :
+            case 7 :
+            case 8 :
+            case 10 :
+            case 12 :
+                tanggal = " bulan ini sampai tanggal 31"
+                break;
+            case 4 :
+            case 6 :
+            case 9 :
+            case 11 :
+                tanggal = " bulan ini sampai tanggal 30"
+                break;
+            case 2 :
+                tanggal = " bulan ini sampai tanggal 28"
+        }
+        alert ("=====tarif parkir=====" + "\n" +
+            "hari" + hari + "\n" +
+            "role" + rolelogin + "\n" +
+            "jurusan" + jurusan + "\n" +
+            "parkir" + parkir + "\n" +
+            "bulan" + bulan + tanggal + "\n"
+        )
+        </script>
+</body>
+</html>

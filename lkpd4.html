@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //nomer 1//
+        // let pabp = Number(prompt("Masukan nilai PABP"));
+        //     let mtk = Number(prompt("Masukan nilai MTK"));
+        //     let dpk = Number(prompt("Masukan nilai DPK"));
+
+        //     function hitungnilaiakhir(pabp, mtk, dpk) {
+        //     let total = pabp + mtk + dpk;
+        //     let ratarata = total / 3;
+        //     let grade;
+
+        //     if (ratarata <= 80 && ratarata >= 100) {
+        //         grade = "A";
+        //     } else if (ratarata <= 75 && ratarata >= 79) {
+        //         grade = "B";
+        //     } else if (ratarata <= 65 && ratarata >= 74) {
+        //         grade = "C";
+        //     } else if (ratarata <= 45 && ratarata >= 64) {
+        //         grade = "D";
+        //     } else if (ratarata < 45) {
+        //         grade = "E";
+        //     } else {
+        //         grade = "A";
+        //     }
+
+        //     alert(`Rata-rata: ${ratarata}\nGrade: ${grade}`);
+        //     }
+
+        //     hitungnilaiakhir(pabp, mtk, dpk);
+
+
+        //nomer 2//
+        function datapegawai(kode){
+    let golongan = kode.substring(0, 1);
+    let tanggal = kode.substring(1, 3);
+    let bulan = kode.substring(3, 5);
+    let tahun = kode.substring(5, 9);
+    let nomorUrut = kode.substring(9, 11);
+
+    let namabulan;
+    switch (bulan){
+        case "01": namaBulan = "JANUARI"; break;
+        case "02": namaBulan = "FEBRUARI"; break;
+        case "03": namaBulan = "MARET"; break;
+        case "04": namaBulan = "APRIL"; break;
+        case "05": namaBulan = "MEI"; break;
+        case "06": namaBulan = "JUNI"; break;
+        case "07": namaBulan = "JULI"; break;
+        case "08": namaBulan = "AGUSTUS"; break;
+        case "09": namaBulan = "SEPTEMBER"; break;
+        case "10": namaBulan = "OKTOBER"; break;
+        case "11": namaBulan = "NOVEMBER"; break;
+        case "12": namaBulan = "DESEMBER"; break;
+        default: namaBulan = "BULAN TIDAK VALID";
+    }
+    let kode = prompt("Masukan kode pegawai(11 digit) : ")
+        }
+        alert ("golongan" + golongan + "\n" + 
+        "tanggal" + tanggal + "\n" + 
+        "bulan" + bulan + "\n" + 
+        "tahun" + tahun + "\n" + 
+        "nomer urut" + nomorUrut
+        )
+        datapegawai(kode)
+    </script>
+</body>
+</html>

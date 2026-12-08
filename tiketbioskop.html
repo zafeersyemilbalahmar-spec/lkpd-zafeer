@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let kode = Number(prompt("Masukkan kode: "))
+let film = ""
+let harga = 0
+let ks = Number(prompt("Masukkan kode studio: "))
+let studio = ""
+let bt = 0
+let tiket = Number(prompt("Masukkan jumlah tiket: "))
+let member = Boolean(prompt("Apakah member aktif: "))
+let diskon = 0
+let pembayaran = prompt("Masukkan metode pembayaran: ").toUpperCase()
+let admin = 0
+let layanan = 3000 * tiket
+
+switch (kode) {
+    case 1:
+        film = "Petualangan Galaksi"
+        harga = 35000
+        break;
+    case 2:
+        film = "Petualangan Galaksi"
+        harga = 40000
+        break;
+    case 3:
+        film = "Petualangan Galaksi"
+        harga = 30000
+        break;
+    case 4:
+        film = "Petualangan Galaksi"
+        harga = 45000
+        break;
+    default:
+        
+}
+
+switch (ks) {
+    case 1:
+        studio = "Regular"
+        bt = 0
+        break;
+    case 2:
+        studio = "Premium"
+        bt = 20000
+        break;
+    case 3:
+        studio = "VIP"
+        bt = 40000
+        break;
+    default:
+        
+}
+
+let belanja = (harga + bt) * tiket
+
+if (member == true){
+    member = "GOLD"
+}
+
+if (member === "GOLD" && tiket >= 5){
+    diskon = 0.1
+}
+
+if (belanja >= 300000) {
+    belanja -= 25000
+}
+
+switch (pembayaran) {
+    case "DEBIT":
+        admin = 5000
+        break;
+    case "E-wallet":
+        admin = 2000
+        break; 
+    default:
+        admin = 0
+}
+
+let total = (belanja - (belanja * diskon)) + admin + layanan
+
+alert("============== STRUK ==============" + "\n" +
+    "NAMA PELANGGAN: "  + "\n" +
+    "FILM: " + film + "\n" +
+    "STUDIO: " + studio + "\n" +
+    "JUMLAH TIKET: " + tiket + "\n" +
+    "STATUS MEMBER: " + member + "\n" + "\n" +
+    "TOTAL HARGA AWAL: " +  "\n" +
+    "DISKON: " + diskon + "\n" + "\n" +
+    "TOTAL BAYAR: " + total
+)
+</script>
+</body>
+</html>
